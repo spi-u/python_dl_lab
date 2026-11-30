@@ -1,0 +1,5 @@
+.dev-tasks/
+.ipynb_checkpoints/
+.venv/
+data/dst-3.0_16_1_hh_database.csv
+
